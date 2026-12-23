@@ -216,6 +216,5 @@ export default async function AdminOverviewPage() {
         </section>
       </div>
     </div>
-    </div>
   );
-}
+
