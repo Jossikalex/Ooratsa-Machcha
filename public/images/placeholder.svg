@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ella Kitchen Café placeholder">
+  <rect width="800" height="600" fill="#f2e9dd" />
+  <circle cx="400" cy="270" r="96" fill="none" stroke="#c68b4e" stroke-width="10" />
+  <path d="M300 250h150v56a42 42 0 0 1-42 42h-66a42 42 0 0 1-42-42v-56Z" fill="none" stroke="#2f241d" stroke-width="12" stroke-linejoin="round" />
+  <path d="M450 262h26a34 34 0 0 1 0 68h-26" fill="none" stroke="#2f241d" stroke-width="12" stroke-linecap="round" />
+  <path d="M350 218c0-16 13-19 13-35M402 218c0-16 13-19 13-35" fill="none" stroke="#c68b4e" stroke-width="10" stroke-linecap="round" />
+  <text x="400" y="470" text-anchor="middle" font-family="Georgia, serif" font-size="38" fill="#2f241d">Ella Kitchen Café</text>
+</svg>
